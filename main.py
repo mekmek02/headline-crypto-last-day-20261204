@@ -1,14 +1,14 @@
 """Write the crypto last-day headline to /output/entry.txt.
 
-One line, newspaper voice, dark humor: the final wallet's seed
-phrase is gone, so the whole market is now permanently
-decentralized in the most useless possible way.
+One line in newspaper voice with dark humor: the final wallet's
+seed phrase is gone for good, so the entire market ends up
+permanently decentralized in the most useless way imaginable.
 Offline and deterministic, as the program/v1 harness requires.
 """
 
 import os
 
-ENTRY = (
+HEADLINE = (
     "Last Wallet's Seed Phrase Lost Forever; "
     "$2 Trillion Now Permanently Decentralized"
 )
@@ -26,7 +26,7 @@ def output_path() -> str:
 
 
 def main() -> None:
-    text = ENTRY.strip()
+    text = HEADLINE.strip()
     if not 1 <= len(text) <= 200:
         raise ValueError("entry must be 1 to 200 characters")
     if "\n" in text:
